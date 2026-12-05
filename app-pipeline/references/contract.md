@@ -111,6 +111,20 @@ todo → doing → delivered → verified → integrated → regression → acce
 
 非法转移一律拒绝。
 
+## 平台能力适配
+
+跨端 App 必须单列这张表；没有适配方案就不许排任务。
+
+| 能力 | Android | Windows | Web | 方案 |
+|---|---|---|---|---|
+| 本地通知 | 本地通知 | 托盘通知 / 无 | 浏览器通知 | 平台适配层 |
+| 后台执行 | WorkManager / 前台服务 | 无 | Service Worker | 降级 |
+| 文件导出 | SAF | 文件选择器 | 下载 | 统一 `ExportService` |
+| 深链跳转 | Intent | 默认浏览器 | window.open | `UrlService` |
+| 本地数据库 | SQLite | SQLite | IndexedDB / WASM | `drift` |
+
+规则：平台差异只允许出现在适配层，业务代码不许直接判断平台。
+
 ## 命名规范
 
 | 对象 | 规则 | 例子 |
@@ -150,6 +164,7 @@ todo → doing → delivered → verified → integrated → regression → acce
 - [ ] 数据字段与 JSON key 一致
 - [ ] 没有重复组件
 - [ ] 接口实现与契约签名一致
+- [ ] 平台能力适配层已实现
 
 ## 示例：登录切片
 

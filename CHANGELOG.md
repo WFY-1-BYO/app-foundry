@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — 2026-12-05
+
+- 用真实想法“私人学习秘书”跑 P1 dry-run，产出 `dryrun/study-assistant/` 六份文档。
+- 按 dry-run 缺口修 reference：
+  - `scope`：七问（新增 AI 边界/外部集成），平台加“先做哪个”。
+  - `contract`：新增“平台能力适配”表（通知/后台/导出/深链/数据库）。
+  - `task-card`：新增“内容包”任务类型。
+
 ## 0.2.0 — 2026-12-05
 
 - 填完四份核心 reference：`scope`、`contract`、`task-card`、`acceptance`。

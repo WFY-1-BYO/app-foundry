@@ -60,6 +60,8 @@ app-foundry/
 ├── tests/
 │   ├── triggers.md
 │   └── dry-run-01.md
+├── dryrun/
+│   └── study-assistant/      P1 示例（不是产品）
 └── vendor/
     └── skill-creator-notes.md
 ```
