@@ -1,0 +1,22 @@
+{
+  "task": "T-103",
+  "commands": [
+    {
+      "cmd": "dart test/tF22_app_links.dart",
+      "exit": 0,
+      "log": "RESULTS/T-103/tF22.log",
+      "result": "pass=11 fail=0 ALL_GREEN"
+    },
+    {
+      "cmd": "dart test/run_all.dart",
+      "exit": 0,
+      "log": "RESULTS/T-103/run_all.log",
+      "result": "total=564 pass=564 fail=0 ALL_GREEN"
+    }
+  ],
+  "runner": "DSH",
+  "worker": "DeepSeek",
+  "workerVerified": false,
+  "timestamp": "2026-12-05T22:05:59.916730+08:00",
+  "notes": "工人在手机无 shell，EVIDENCE 标未运行未伪造；按 G12 由 DSH 代跑。Java 仅静态检查（括号平衡+方法齐全），编译交 GitHub Actions。"
+}
