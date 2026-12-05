@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.8 — 2026-12-05
+
+- 核实：你的元宝电脑端没有模型切换；撤销“元宝选 DeepSeek”假设。
+- G0 改为 **DeepSeek App 主力**；元宝只做长文/草稿，代码需确认能切 DeepSeek。
+- 元宝评分 4.25 → 3.95；`AI-MATRIX` / `QUOTA` / `dispatch` / `DELIVER` 同步。
+
 ## 0.2.7 — 2026-12-05
 
 - 新增 `DELIVER/`，按 AI 分文件夹：

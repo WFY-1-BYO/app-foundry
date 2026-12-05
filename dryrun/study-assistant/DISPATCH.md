@@ -18,7 +18,7 @@
 2. 新建对话 A：上传 `02-源码上下文.md`，再上传或粘贴 `01-任务包.md`。
 3. 发送；回复全文保存到 `RESULTS/T-101.md`，或直接发我。
 4. 新建对话 B，用 `DELIVER/DeepSeek/T-106/`，同样发。
-5. 如果 DeepSeek 排队/限流，T-106 改用 `DELIVER/元宝/T-106/`（模型选 DeepSeek 4.0 Pro）。
+5. 如果 DeepSeek 排队/限流，T-106 改用 `DELIVER/元宝/T-106/`（有模型切换才选 DeepSeek；没有就用混元，或改回 DeepSeek App 等一会儿）。
 
 > 文件夹已经按 AI 分好，见 `DELIVER/README.md`。
 
