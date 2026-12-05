@@ -89,6 +89,8 @@ app-foundry/
 | 字段 | 类型 | 说明 |
 |---|---|---|
 | `date` | string | YYYY-MM-DD |
+| `accounts.confirmed` | string[] | 已确认有账号的平台 |
+| `accounts.unconfirmed` | string[] | 未确认 / 按需注册的平台 |
 | `providers.<id>.unit` | string | `points` / `images` / `free` / `unknown` |
 | `providers.<id>.balance` | number \| null | 当前余额；免费型为 null |
 | `providers.<id>.dailyGrant` | number \| null | 每日发放 |
