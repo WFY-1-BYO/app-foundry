@@ -53,11 +53,21 @@
 - `gitCommit` 必须是当前提交。
 - 构建类任务把产物路径写进 `artifacts`。
 
+## 执行剖面与 EVIDENCE 归属
+
+EVIDENCE 由谁跑，取决于工人的执行剖面，不搞一刀切：
+
+- **有 shell 的工人**（桌面 Harness、能跑 dart/javac 的环境）：默认自己跑验收命令、自己出 EVIDENCE，证据里 `runner: worker`。
+- **无 shell 的工人**（手机对话，只能贴文本）：交不出 EVIDENCE 是正常的，不因此判 `blocked`，也不许它伪造 `exit: 0` / `TOTAL`。它只交 `文件 + HANDOFF`；EVIDENCE 由 DSH 在自己的执行环境代跑生成，证据里写明 `runner: DSH`、`worker: <名称>`、`workerVerified: false`。
+- **判断方法**：看回传——工人明说「无法执行 dart / javac」，或 EVIDENCE 里 `dartTestsRun: false` / `exit: null`，即按无 shell 处理，不要反复追问。
+- **优先工人**：只要工人能跑，就优先工人跑；DSH 代跑是兜底，不是默认。
+- DSH 代跑的命令、退出码、日志必须真实；代跑只核验证据，不等于替工人写代码。
+
 ## G1 单功能
 
 每个任务交付后立刻做，顺序不能变：
 
-1. **收货三件套**：约定路径的文件、`EVIDENCE/T-xxx.json`、`HANDOFF/T-xxx.md`。
+1. **收货三件套**：约定路径的文件、`EVIDENCE/T-xxx.json`、`HANDOFF/T-xxx.md`。无 shell 工人按上一节只交文件 + HANDOFF，EVIDENCE 由 DSH 代跑补齐。
 2. **DSH 重跑**：自己跑一遍验收命令，不信任 AI 的“我测过了”。
 3. **检查清单**：逐条对照任务卡的验收清单。
 4. **写证据**：把命令、退出码、日志、截图写进 `EVIDENCE/`。
