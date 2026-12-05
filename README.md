@@ -2,7 +2,7 @@
 
 > App 铸造厂 —— 用 DSH 当“包工头”、多个外部 AI 当工人的 App 开发流水线 Skill 集。
 
-> 状态：`v0.2.1` — P1 dry-run 跑通，reference 已按缺口修补。
+> 状态：`v0.2.2` — dry-run 识别出棕地项目，改为 v2.3 增量。
 > 仓库位置：本地仓库根目录（不写个人路径）；GitHub：https://github.com/WFY-1-BYO/app-foundry
 > 规格见 `SPEC.md`，需求见 `PRD.md`；本目录是**开发源**，不是安装位置。
 
