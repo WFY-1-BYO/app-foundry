@@ -30,7 +30,7 @@
 
 ## 元宝备用
 
-DeepSeek 排队/限流时，发 `元宝/T-106`。**有模型切换才选 DeepSeek；没有就用混元**，或改回 DeepSeek App 等一会儿。
+DeepSeek 排队/限流时，发 `元宝/T-106`，模型下拉选 **DeepSeek**。
 
 ## 不要
 

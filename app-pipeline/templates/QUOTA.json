@@ -98,8 +98,8 @@
       "avgPerTask": 0,
       "costPerUnit": null,
       "unlimited": true,
-      "models": ["Hunyuan Hy3"],
-      "note": "免费不限量；DeepSeek 是否可切以客户端为准；不能切就按混元用；高峰会排队"
+      "models": ["Hunyuan Hy4", "Hunyuan Hy3", "DeepSeek"],
+      "note": "免费不限量；模型下拉可选 DeepSeek（截图已确认）；高峰会排队"
     },
     "qwen": {
       "unit": "free",

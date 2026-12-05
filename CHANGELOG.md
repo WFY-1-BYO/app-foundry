@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3 — 2026-12-05
+
+- 截图确认：元宝可选 **DeepSeek / Hy4 / Hy3**；撤销“元宝不能切”的错误判断。
+- 元宝恢复免费主力，评分回到 4.25；G0 分配改为元宝（DeepSeek）优先。
+- `QUOTA`、`AI-MATRIX`、`dispatch`、`DELIVER` 说明同步：元宝里必须手动选 DeepSeek。
+
 ## 0.3.2 — 2026-12-05
 
 - 修复仓库既有 CI 问题：Gradle wrapper 8.0 → 8.9（AGP 8.7.2 要求），提交 `b4881b1`。
