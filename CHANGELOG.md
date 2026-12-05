@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3 — 2026-12-05
+
+- P1 确认：续建 v2.2.0、Notein 先分屏、Widget 放 v2.4、深链可自定义。
+- P2 产出增量契约 5 份：通知、深链、分屏、短答、总表。
+- 契约按 **JS ↔ Native 桥**写（`window.PlatformBridge`），数据保持 `.studypack` 14 实体。
+
 ## 0.2.2 — 2026-12-05
 
 - 发现旧仓库 `study-agent` v2.2.0（494 用例 / 42 断言 / APK / PRD），不是空项目。
