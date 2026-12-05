@@ -1,0 +1,21 @@
+
+[T-103 内置项]
+  PASS  内置三项默认值与 deeplinks.md 一致
+
+[T-103 AppLinkStore]
+  PASS  add → list 能读到，remove 后读不到
+  PASS  删除内置项返回 BLOCKED
+  PASS  删除不存在项返回 NOT_FOUND
+  PASS  自定义 id 不与内置 id 冲突且多次 add 不重复
+
+[T-103 校验]
+  PASS  intent / file / javascript 被拒
+  PASS  超长字段被拒
+  PASS  空 label 被拒
+  PASS  uri 为空但 fallbackUrl 合法时允许
+
+[T-103 序列化]
+  PASS  AppLink JSON 往返
+  PASS  AppLink 列表序列化往返
+
+TOTAL pass=11 fail=0 ALL_GREEN
