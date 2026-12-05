@@ -1,0 +1,11 @@
+{
+  "task": "T-101",
+  "command": "dart test/tF20_reminders.dart",
+  "exitCode": 0,
+  "timestamp": "2026-12-05T18:30:00+08:00",
+  "logPath": "RESULTS/T-101/tF20.log",
+  "gitCommit": "580243d",
+  "screenshots": [],
+  "artifacts": [],
+  "notes": "15/15 green；全量 run_all 519/521，2 个失败只是 node 未安装（tF15/tF19 环境问题）；Android 编译待 GitHub 恢复后跑 CI。"
+}

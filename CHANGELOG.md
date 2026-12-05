@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.11 — 2026-12-05
+
+- 从保存的 DeepSeek HTML 中提取 T-101 全部 9 个文件；应用到 `study-agent` 分支 `t-101`（提交 `580243d`）。
+- AI 原测试用 `package:test`，已重写为仓库零依赖 `framework.dart`。
+- 结果：`tF20` 15/15 绿；全量 519/521，2 个失败只是 `node` 未安装。
+- `t-101` 推送失败（GitHub 连接超时）；Android 编译待 CI 恢复。
+
 ## 0.2.10 — 2026-12-05
 
 - 收到 T-101 部分交付：`tF20_reminders.dart` + 交接；保存到 `RESULTS/T-101/`。

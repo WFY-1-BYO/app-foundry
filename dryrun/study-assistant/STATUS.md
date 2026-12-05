@@ -6,7 +6,7 @@
 
 | 任务 | 模块 | owner | 状态 | 依赖 |
 |---|---|---|---|---|
-| T-101 | 通知与精确闹钟 | 待定 | blocked（缺 7 个文件） | — |
+| T-101 | 通知与精确闹钟 | 待定 | delivered（Dart 过，编译待 CI） | — |
 | T-102 | 每日摘要 | 待定 | todo | T-101 |
 | T-103 | 深链（内置+自定义） | 待定 | todo | T-101 |
 | T-104 | 前端整合与倒计时 | 待定 | todo | T-101/102/103/105 |
@@ -29,8 +29,7 @@
 
 ## 当前阻塞
 
-- T-101：只收到 `test/tF20_reminders.dart` + 交接；缺 5 个 Java、`lib/reminders.dart`、`MainActivity`/`AndroidManifest` 修改。
-- 待 AI 补一个完整 diff，见 `RESULTS/T-101/FOLLOWUP.md`。
+- T-101：文件已齐、Dart 15/15 绿；`t-101` 分支已提交 `580243d`，但 GitHub 连接失败，远程未推送，Android 编译未验证。
 
 ## 下一步
 

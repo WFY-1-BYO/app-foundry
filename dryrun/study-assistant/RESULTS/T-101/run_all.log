@@ -1,0 +1,35 @@
+﻿===== 全量回归：发现 20 个功能测试 =====
+  GREEN  tF0_framework.dart  pass=13 fail=0 exit=0
+  GREEN  tF10_variants.dart  pass=20 fail=0 exit=0
+  GREEN  tF11_notes.dart  pass=49 fail=0 exit=0
+  GREEN  tF12_resources.dart  pass=49 fail=0 exit=0
+  GREEN  tF13_ai.dart  pass=39 fail=0 exit=0
+  GREEN  tF14_ui.dart  pass=53 fail=0 exit=0
+  RED    tF15_interaction.dart  pass=18 fail=1 exit=1
+          FAIL  node tools/interaction_check.mjs 杩斿洖 ALL_GREEN :: ProcessException: 绯荤粺鎵句笉鍒版寚瀹氱殑鏂囦欢銆?(at ../../runtime/bin/process_win.cc:577)
+        TOTAL pass=18 fail=1 HAS_FAILURE
+          - F15 楠屾敹鈶?鐪熷疄鐐瑰嚮楠屾敹绾冲叆鍏ㄩ噺闂ㄧ锛圕DP 瀹炴祴锛?/ node tools/interaction_check.mjs 杩斿洖 ALL_GREEN :: ProcessException: 绯荤粺鎵句笉鍒版寚瀹氱殑鏂囦欢銆?(at ../../runtime/bin/process_win.cc:577)
+  GREEN  tF16_kb.dart  pass=26 fail=0 exit=0
+  GREEN  tF17_providers.dart  pass=13 fail=0 exit=0
+  RED    tF19_refactor.dart  pass=11 fail=1 exit=1
+          FAIL  node tools/refactor_check.mjs 杩斿洖 ALL_GREEN :: ProcessException: 绯荤粺鎵句笉鍒版寚瀹氱殑鏂囦欢銆?(at ../../runtime/bin/process_win.cc:577)
+        TOTAL pass=11 fail=1 HAS_FAILURE
+          - F19 楠屾敹鈶?閫愬姛鑳界湡瀹炰氦浜掞紙CDP锛夌撼鍏ュ叏閲忛棬绂?/ node tools/refactor_check.mjs 杩斿洖 ALL_GREEN :: ProcessException: 绯荤粺鎵句笉鍒版寚瀹氱殑鏂囦欢銆?(at ../../runtime/bin/process_win.cc:577)
+  GREEN  tF1_models.dart  pass=40 fail=0 exit=0
+  GREEN  tF20_reminders.dart  pass=15 fail=0 exit=0
+  GREEN  tF2_studypack.dart  pass=22 fail=0 exit=0
+  GREEN  tF3_storage.dart  pass=13 fail=0 exit=0
+  GREEN  tF4_preferences.dart  pass=24 fail=0 exit=0
+  GREEN  tF5_tasks.dart  pass=25 fail=0 exit=0
+  GREEN  tF6_slotpool.dart  pass=24 fail=0 exit=0
+  GREEN  tF7_plans.dart  pass=21 fail=0 exit=0
+  GREEN  tF8_session.dart  pass=23 fail=0 exit=0
+  GREEN  tF9_weakpoint.dart  pass=21 fail=0 exit=0
+
+===== 回归汇总 =====
+功能测试文件: 20
+用例总数:     521
+通过:         519
+失败:         2
+结论:         FAILED 未通过
+未通过文件: tF15_interaction.dart, tF19_refactor.dart

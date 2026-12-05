@@ -1,0 +1,21 @@
+﻿
+[Reminder 模型]
+  PASS  合法字段构造
+  PASS  空 taskId 抛 ValidationError
+  PASS  triggerAt 非正抛 ValidationError
+  PASS  非法 mode 抛 ValidationError
+  PASS  三种合法 mode 均可构造
+  PASS  JSON 往返无损
+  PASS  copyWith 只改 exact
+
+[ReminderStore]
+  PASS  upsert 同 taskId 覆盖（只保留一个）
+  PASS  cancel 移除指定项
+  PASS  list 按 triggerAt 升序
+  PASS  takeDue 只取到期、排序、并移除
+  PASS  toPreferencesJson 使用 reminder.<taskId> key
+  PASS  fromPreferencesJson 只处理 reminder. 前缀
+  PASS  toPreferencesJson ↔ fromPreferencesJson 往返一致
+  PASS  stableStringify 用于值序列化：同 key 顺序稳定
+
+TOTAL pass=15 fail=0 ALL_GREEN
