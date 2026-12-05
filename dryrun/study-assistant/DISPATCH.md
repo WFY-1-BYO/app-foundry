@@ -14,13 +14,13 @@
 
 ## 步骤
 
-1. 打开 DeepSeek 网页，新建对话 A。
-2. 上传 `CONTEXT/T-101.context.md`（当前源码），再把 `PACKETS/T-101.packet.md` 的内容粘贴进对话。
-3. 发送；它输出代码/补丁后，把回复全文保存到 `RESULTS/T-101.md`，或直接发我。
-4. 新对话 B，上传 `CONTEXT/T-106.context.md` + 粘贴 `PACKETS/T-106.packet.md`。
-5. 如果 DeepSeek 排队/限流，T-106 改元宝（模型选 DeepSeek 4.0 Pro）。
+1. 打开 `DELIVER/DeepSeek/T-101/`。
+2. 新建对话 A：上传 `02-源码上下文.md`，再上传或粘贴 `01-任务包.md`。
+3. 发送；回复全文保存到 `RESULTS/T-101.md`，或直接发我。
+4. 新建对话 B，用 `DELIVER/DeepSeek/T-106/`，同样发。
+5. 如果 DeepSeek 排队/限流，T-106 改用 `DELIVER/元宝/T-106/`（模型选 DeepSeek 4.0 Pro）。
 
-> 如果上传不了文件，就先把 `CONTEXT` 里的内容整段粘贴进去，再贴任务包。
+> 文件夹已经按 AI 分好，见 `DELIVER/README.md`。
 
 ## 回传格式
 

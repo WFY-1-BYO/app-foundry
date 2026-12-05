@@ -2,7 +2,7 @@
 
 > App 铸造厂 —— 用 DSH 当“包工头”、多个外部 AI 当工人的 App 开发流水线 Skill 集。
 
-> 状态：`v0.2.6` — P4 已派工 T-101 / T-106，等待回收。
+> 状态：`v0.2.7` — 待发送文件已按 AI 分好（`DELIVER/`）。
 > 仓库位置：本地仓库根目录（不写个人路径）；GitHub：https://github.com/WFY-1-BYO/app-foundry
 > 规格见 `SPEC.md`，需求见 `PRD.md`；本目录是**开发源**，不是安装位置。
 
