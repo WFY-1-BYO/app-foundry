@@ -1,0 +1,55 @@
+# Changelog
+
+## 0.1.7 — 2026-12-05
+
+- 隐私：移除公开仓库中的真实姓名与个人路径；`LICENSE` 版权人改为 `WFY-1-BYO`；重写 `main` 历史。
+- `AI-MATRIX`：增加市面移动端对照、13 个领域最强、DeepSeek 可扩展、WorkBuddy 聚合器、Coze 异步过夜、混元代码评价。
+- 评分更新：元宝 4.25 / 智谱 3.90 / DeepSeek 3.80 / 千问 3.75 / 豆包 3.65 / WorkBuddy 3.55 / Coze 2.15。
+- 编译全部交给 GitHub Actions；全中文。
+
+## 0.1.6 — 2026-12-05
+
+- 额度更新：WorkBuddy 上限 3000、过月清；智谱 1000 新用户积分 12 月末清；记录 Coze/豆包 公开资料冲突。
+- `AI-MATRIX` 增加 7 个 AI 的加权评分、工种推荐与花费顺序。
+- 技术栈定为 **Flutter**（Android APK + Windows exe + Web）；默认人工搬运；全中文。
+- `PRD` 更新现有额度、目标产物与开放问题。
+
+## 0.1.5 — 2026-12-05
+
+- 按用户提供的账户数据更新 `AI-MATRIX.md` 与 `QUOTA.json`：WorkBuddy 2900 + 100/天（累计）、智谱 1200 + 200/天（清零）、Coze 60/天、豆包 10 图/天、DeepSeek 免费。
+- `QUOTA.json` 字段改为 `unit` / `balance` / `dailyGrant` / `cumulative`，区分清零型与累计型。
+- `dispatch` 增加花费顺序：先花当天清零的，WorkBuddy 当储备。
+- `PRD` 更新现有额度与开放问题。
+
+## 0.1.4 — 2026-12-05
+
+- 首次推送到 GitHub：`WFY-1-BYO/app-foundry`（首个提交 `968e8a3`）。
+- 新增 `.gitattributes`，行尾统一 LF。
+- `GIT-SETUP.md` 改为实际状态：便携 git、用户 PATH、认证与撤销提醒。
+
+## 0.1.3 — 2026-12-05
+
+- `GIT-SETUP.md` 重写：加入 GitHub 仓库身份（名称 / 描述 / topics）、创建步骤、无 git 网页上传、git 推送。
+- GitHub 已恢复访问；本机仍未安装 git。
+
+## 0.1.2 — 2026-12-05
+
+- 仓库定名 `app-foundry`（App 铸造厂），目录改为本地 H 盘（路径不写进仓库）。
+- 新增 `SPEC.md`（仓库规格：目录、命名、版本、git、质量、发布）与 `LICENSE`（MIT）。
+- `README`、`PRD`、`GIT-SETUP` 的路径与计数同步（18 个模板）。
+
+## 0.1.1 — 2026-12-05
+
+- 新增 `PRD.md`（产品需求文档 v0.1）。
+- 任务级交接成为强制项：写入`PACKET` 回传格式、`task-card` 字段 9、`acceptance` G1。
+- `AI-MATRIX` 增加 8 个工种标签与选择规则；skill 正文不写死“某 AI = 某领域”。
+- 新增 `GIT-SETUP.md`、`.gitignore`；仓库先放到 H 盘（后定名 `app-foundry`）。
+
+## 0.1.0-skeleton — 2026-12-05
+
+- 建立目录骨架：`app-pipeline/` + `references/` + `templates/` + `tests/` + `vendor/`。
+- 确定 10 模块清单（见 `MODULES.md`）。
+- 写入 `SKILL.md` 的阶段表、装配规则、硬规则。
+- 所有 reference 与 template 建立占位内容，标注 `TODO`。
+- 记录 DSH Go 的移动端事实（Android 本机引擎 / 远程连接 / 手机操控）。
+- 决定路径 A：先骨架后内容。

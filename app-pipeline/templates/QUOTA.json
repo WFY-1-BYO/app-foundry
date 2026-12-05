@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-05",
+  "providers": {
+    "workbuddy": {
+      "unit": "points",
+      "balance": 2900,
+      "dailyGrant": 100,
+      "cumulative": true,
+      "cap": 3000,
+      "reset": "monthly",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "可累计，上限 3000，过月清空（重置不用操心）；内置 Kimi/DeepSeek/混元/MiniMax 等模型"
+    },
+    "zhipu": {
+      "unit": "points",
+      "balance": 1200,
+      "reserve": 1000,
+      "reserveExpiresAt": "2026-12-31",
+      "dailyGrant": 200,
+      "cumulative": false,
+      "cap": null,
+      "reset": "00:00",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "1000 新用户积分 12 月末清零；每日 200 隔夜清零"
+    },
+    "coze": {
+      "unit": "points",
+      "balance": 60,
+      "dailyGrant": 60,
+      "cumulative": false,
+      "cap": null,
+      "reset": "00:00",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "每天 60，日清；积分耗尽前提交的任务会跑完，次日有积分时看结果"
+    },
+    "doubao": {
+      "unit": "images",
+      "balance": 10,
+      "dailyGrant": 10,
+      "cumulative": false,
+      "cap": null,
+      "reset": "00:00",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "你说每天 10 张；公开资料有每日 200+ 免费的说法，待确认"
+    },
+    "deepseek": {
+      "unit": "free",
+      "balance": null,
+      "dailyGrant": null,
+      "cumulative": false,
+      "cap": null,
+      "reset": "daily",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "免费但有限流；2026-11 起限制长对话与每日额度；可用 DSH Go 插件扩展生图"
+    },
+    "yuanbao": {
+      "unit": "free",
+      "balance": null,
+      "dailyGrant": null,
+      "cumulative": false,
+      "cap": null,
+      "reset": null,
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "公开资料：代码与长文本免费不限量"
+    },
+    "qwen": {
+      "unit": "unknown",
+      "balance": null,
+      "dailyGrant": null,
+      "cumulative": false,
+      "cap": null,
+      "reset": null,
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "note": "基础生图免费，额度规则待确认"
+    }
+  },
+  "rules": {
+    "budgetMultiplier": 1.5,
+    "fuseRatio": 0.8,
+    "spendExpiringFirst": true,
+    "reserveUse": "critical-path-only"
+  }
+}

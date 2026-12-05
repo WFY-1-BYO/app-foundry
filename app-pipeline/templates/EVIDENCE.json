@@ -1,0 +1,10 @@
+{
+  "task": "T-XXX",
+  "command": "",
+  "exitCode": 0,
+  "timestamp": "YYYY-MM-DDTHH:mm:ss+08:00",
+  "logPath": "EVIDENCE/T-XXX.log",
+  "gitCommit": "",
+  "screenshots": [],
+  "notes": ""
+}
