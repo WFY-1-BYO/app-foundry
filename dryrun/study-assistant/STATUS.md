@@ -1,6 +1,6 @@
 # STATUS — study-agent v2.3
 
-> 阶段：P4（T-101 / T-102 / T-106 已交付，等待真机验收）· 更新：2026-12-05
+> 阶段：P4（T-103 / T-105 已派 BATCH-01；T-101 / T-102 / T-106 已交付待真机）· 更新：2026-12-05
 
 ## 任务看板
 
@@ -8,9 +8,9 @@
 |---|---|---|---|---|
 | T-101 | 通知与精确闹钟 | 待定 | delivered（15/15 + 编译通过；真机待测） | — |
 | T-102 | 每日摘要 | 待定 | delivered（19/19 + 全量553/553；真机未测） | T-101 |
-| T-103 | 深链（内置+自定义） | 待定 | todo | T-101 |
+| T-103 | 深链（内置+自定义） | DeepSeek | doing（BATCH-01 第 1 张） | T-101 |
 | T-104 | 前端整合与倒计时 | 待定 | todo | T-101/102/103/105 |
-| T-105 | Notein 分屏 / PDF | 待定 | todo | T-101 |
+| T-105 | Notein 分屏 / PDF | DeepSeek | doing（BATCH-01 第 2 张） | T-101 |
 | T-106 | 短答不判分 | 待定 | delivered（13/13 + 编译通过；缺交接） | — |
 
 状态：`todo / doing / delivered / verified / integrated / regression / accepted / blocked`
@@ -37,4 +37,4 @@
 
 ## 下一步
 
-用户真机验收 T-101/T-102/T-106 → 过了再合 main → 派 T-103/105 → 最后 T-104 整合。
+用户执行 `PACKETS/BATCH-01.md` → DSH 回收 G1（三样 + 契约对账 + CI 编译）→ 真机验收 → 过了再合 main → 派 T-104 整合。
