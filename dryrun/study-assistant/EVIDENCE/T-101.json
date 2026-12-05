@@ -7,5 +7,5 @@
   "gitCommit": "580243d",
   "screenshots": [],
   "artifacts": [],
-  "notes": "15/15 green；全量 run_all 519/521，2 个失败只是 node 未安装（tF15/tF19 环境问题）；Android 编译待 GitHub 恢复后跑 CI。"
+  "notes": "15/15 green；全量 519/521（T-106 合入前），2 个失败只是 node 未安装；APK 编译成功 run 47510707127；真机通知/闹钟待测。"
 }

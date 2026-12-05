@@ -7,5 +7,5 @@
   "gitCommit": "f25386f",
   "screenshots": [],
   "artifacts": [],
-  "notes": "13/13 green；patch 一次 git apply 通过；全量 532/534，2 个失败只是 node 未安装（tF15/tF19）。缺交接文件。"
+  "notes": "13/13 green；patch 一次 git apply 通过；全量 532/534（2 个 node 环境失败）；APK 编译成功 run 47510707127；缺交接文件，真机待测。"
 }
