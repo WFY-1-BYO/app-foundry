@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1 — 2026-12-05
+
+- 元宝 T-106 patch 审核：`git apply` 一次通过，`tF25` 13/13；全量 532/534。
+- 新增 `RESULTS/SCORECARD.md`：元宝 7.6 / DeepSeek 7.0；质量 vs 速度。
+- 任务包升级：`PACKETS/00-工程约定.md` 已加入每个 DELIVER 目录；模板与 task-card 增加“工程约定”必填。
+- CI 发现仓库既有问题：Gradle wrapper 8.0 低于 AGP 8.7.2 要求的 8.9；本地修 `b4881b1`，推送待恢复。
+
 ## 0.3.0 — 2026-12-05
 
 - 元宝 T-106 patch 已应用：`git apply` 一次通过，`tF25` 13/13；全量 532/534（2 个 node 环境失败）。
