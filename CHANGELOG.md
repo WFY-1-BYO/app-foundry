@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.10 — 2026-12-05
+
+- 收到 T-101 部分交付：`tF20_reminders.dart` + 交接；保存到 `RESULTS/T-101/`。
+- 缺 5 个 Java、`lib/reminders.dart`、`MainActivity`/`Manifest` 修改；T-101 记 `blocked`。
+- 新增 `MISSING.md` 与 `FOLLOWUP.md`（要求 AI 输出完整 diff）。
+
 ## 0.2.9 — 2026-12-05
 
 - 截图确认：元宝上传文件后只回复“读过了”，不会自动执行任务；新增 `03-发送语.md`。
