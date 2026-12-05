@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.5 — 2026-12-05
+
+- G0 改为**免费优先**：元宝 / DeepSeek App 先，智谱 200 次之，WorkBuddy 积分最后。
+- WorkBuddy 先 **V4.1-Flash**，V4-Pro 更耗积分，只在兜底时用。
+- `AI-MATRIX` / `dispatch` / `QUOTA` 同步花费顺序；T-104 模型字段改为“元宝 DeepSeek”。
+
 ## 0.2.4 — 2026-12-05
 
 - P3：6 张任务卡 + 6 个任务包 + `STATUS.md` 看板。

@@ -18,8 +18,8 @@
       "avgPerTask": 0,
       "costPerUnit": null,
       "unlimited": false,
-      "models": ["DeepSeek-V4-Pro", "GLM", "Kimi", "Hunyuan", "MiniMax"],
-      "note": "聚合器；额度是平台积分；代码任务选 DeepSeek/GLM，别默认混元"
+      "models": ["DeepSeek-V4.1-Flash", "DeepSeek-V4-Pro", "GLM", "Kimi", "Hunyuan", "MiniMax"],
+      "note": "聚合器；额度是平台积分；先 V4.1-Flash，V4-Pro 更耗积分；别默认混元"
     },
     "zhipu": {
       "unit": "points",
