@@ -1,0 +1,31 @@
+===== 全量回归：发现 23 个功能测试 =====
+  GREEN  tF0_framework.dart  pass=13 fail=0 exit=0
+  GREEN  tF10_variants.dart  pass=20 fail=0 exit=0
+  GREEN  tF11_notes.dart  pass=49 fail=0 exit=0
+  GREEN  tF12_resources.dart  pass=49 fail=0 exit=0
+  GREEN  tF13_ai.dart  pass=39 fail=0 exit=0
+  GREEN  tF14_ui.dart  pass=53 fail=0 exit=0
+  GREEN  tF15_interaction.dart  pass=19 fail=0 exit=0
+  GREEN  tF16_kb.dart  pass=26 fail=0 exit=0
+  GREEN  tF17_providers.dart  pass=13 fail=0 exit=0
+  GREEN  tF19_refactor.dart  pass=12 fail=0 exit=0
+  GREEN  tF1_models.dart  pass=40 fail=0 exit=0
+  GREEN  tF20_reminders.dart  pass=15 fail=0 exit=0
+  GREEN  tF21_daily_summary.dart  pass=19 fail=0 exit=0
+  GREEN  tF22_app_links.dart  pass=11 fail=0 exit=0
+  GREEN  tF25_short_answer.dart  pass=13 fail=0 exit=0
+  GREEN  tF2_studypack.dart  pass=22 fail=0 exit=0
+  GREEN  tF3_storage.dart  pass=13 fail=0 exit=0
+  GREEN  tF4_preferences.dart  pass=24 fail=0 exit=0
+  GREEN  tF5_tasks.dart  pass=25 fail=0 exit=0
+  GREEN  tF6_slotpool.dart  pass=24 fail=0 exit=0
+  GREEN  tF7_plans.dart  pass=21 fail=0 exit=0
+  GREEN  tF8_session.dart  pass=23 fail=0 exit=0
+  GREEN  tF9_weakpoint.dart  pass=21 fail=0 exit=0
+
+===== 回归汇总 =====
+功能测试文件: 23
+用例总数:     564
+通过:         564
+失败:         0
+结论:         ALL_GREEN 全量通过
