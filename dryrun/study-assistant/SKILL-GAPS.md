@@ -16,6 +16,7 @@
 | G09 | 编排器环境 git clone / tarball 反复断，无法落盘 | skill 假定 DSH 能直接读写项目目录 | 落盘备选通道：GitHub Contents / Git Data API 逐文件原子提交 | 新增 platform 片段 | 已绕过，待写入 |
 | G10 | 外部 AI 看不到仓库，但 skill 说「共享层按需引用」；照字面理解工人拿不到工程约定（T-101 因此白写过 15 条用例） | 「引用」对无仓库访问的工人不成立，装配时要变成「附件」 | 装配规则改成：引用 = DSH 做切片 + 打附件包 + 派工单写明贴什么 | SKILL.md「装配规则」 | 已修（BATCH-01 首次执行） |
 | G11 | `handoff.md` 原有三项待补（交接包字段、复述检查评分表、老 AI review 检查项）至今未补 | — | 下一轮 skill 建设任务 | handoff.md | 待修 |
+| G13 | 回传文件太长在手机复制到对话时被截断：LinkBridge.java 断在 `catch (SecurityException e) {`，app_links.dart 断在 `return const AppLi`（单词中间），G1 拿到截断文件无法编译/跑测 | 派发侧做了合并瘦身，回传侧没有对称长度约束，也没有分次回传 SOP | ① 任务包回传节写明「每个文件单发一条，超 200 行分 1/2、2/2」；② 工人回传前自查首尾行；③ DSH 收货先做文件完整性检查（首尾锚点），截断直接退回不进证据核验 | handoff.md、platform/mobile.md、task-card.md | 待修 |
 
 ## 对 skill 正文的修订记录
 
