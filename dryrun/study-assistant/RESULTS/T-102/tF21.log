@@ -1,0 +1,35 @@
+
+[T-102 / 调度时刻]
+  PASS  每天 07:00 触发：本地 07:00 换算成正确 epoch 毫秒
+  PASS  零时区 07:00 → UTC 07:00
+  PASS  非法时刻（超早时间戳）抛 ValidationError
+
+[T-102 / 同日去重]
+  PASS  同日同偏移已调度过 → 不重复
+  PASS  换一天 → 允许调度
+  PASS  首次调度（lastDay=null）→ 允许
+
+[T-102 / 时区变化重排]
+  PASS  同日但时区偏移变了 → 允许重排
+  PASS  时区变化后 triggerAt 随之改变
+
+[T-102 / 无任务不推送]
+  PASS  空任务列表 → build 返回 null
+  PASS  全部禁用 → build 返回 null
+
+[T-102 / 摘要内容]
+  PASS  摘要 = 最近未完成任务 + 数量
+  PASS  显式指定 nearest 时以它为准
+  PASS  mode 继承最近任务的提醒模式
+  PASS  禁用的最早任务不参与挑选
+
+[T-102 / 点击打开首页（taskId 契约）]
+  PASS  固定 taskId = daily-summary，原生据此走首页分支
+  PASS  toReminderInput 协议字段齐全且与 Reminder 一致
+
+[T-102 / 序列化与校验]
+  PASS  DailySummary fromJson/toJson 往返一致
+  PASS  非法 triggerAt 抛 ValidationError
+  PASS  非法 mode 抛 ValidationError
+
+TOTAL pass=19 fail=0 ALL_GREEN
