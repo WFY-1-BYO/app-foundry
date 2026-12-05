@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 — 2026-12-05
+
+- 填完四份核心 reference：`scope`、`contract`、`task-card`、`acceptance`。
+- `scope`：六问 + 情景推演 + 四档 + Given/When/Then + 蔓延信号。
+- `contract`：五类接口 + 命名规范 + 变更请求 + G2 检查。
+- `task-card`：10 字段详解 + 粒度 + DoR + 任务包渲染 + 示例。
+- `acceptance`：Flutter 测试命令 + 证据 schema + G1/G2/G3 + 反作弊 + GitHub Actions。
+
 ## 0.1.9 — 2026-12-05
 
 - Kimi 改为**条件使用**：重要、不急、长任务、用户确认，四者同时满足才用。
