@@ -7,22 +7,30 @@
       "dailyGrant": 100,
       "cumulative": true,
       "cap": 3000,
+      "reserve": null,
+      "reserveExpiresAt": null,
       "reset": "monthly",
       "expiresAt": null,
       "avgPerTask": 0,
-      "note": "可累计，上限 3000，过月清空（重置不用操心）；内置 Kimi/DeepSeek/混元/MiniMax 等模型"
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["DeepSeek-V4-Pro", "GLM", "Kimi", "Hunyuan", "MiniMax"],
+      "note": "聚合器；额度是平台积分；代码任务选 DeepSeek/GLM，别默认混元"
     },
     "zhipu": {
       "unit": "points",
       "balance": 1200,
-      "reserve": 1000,
-      "reserveExpiresAt": "2026-12-31",
       "dailyGrant": 200,
       "cumulative": false,
       "cap": null,
+      "reserve": 1000,
+      "reserveExpiresAt": "2026-12-31",
       "reset": "00:00",
       "expiresAt": null,
       "avgPerTask": 0,
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["GLM-5"],
       "note": "1000 新用户积分 12 月末清零；每日 200 隔夜清零"
     },
     "coze": {
@@ -31,21 +39,31 @@
       "dailyGrant": 60,
       "cumulative": false,
       "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
       "reset": "00:00",
       "expiresAt": null,
       "avgPerTask": 0,
-      "note": "每天 60，日清；积分耗尽前提交的任务会跑完，次日有积分时看结果"
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["multi"],
+      "note": "每天 60，日清；积分耗尽前提交的任务会跑完，次日看结果（异步过夜）"
     },
     "doubao": {
-      "unit": "images",
-      "balance": 10,
-      "dailyGrant": 10,
+      "unit": "image-credits",
+      "balance": 20,
+      "dailyGrant": 20,
       "cumulative": false,
       "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
       "reset": "00:00",
       "expiresAt": null,
       "avgPerTask": 0,
-      "note": "你说每天 10 张；公开资料有每日 200+ 免费的说法，待确认"
+      "costPerUnit": "3-4 credits/image",
+      "unlimited": false,
+      "models": ["Doubao 2.0", "Seedream"],
+      "note": "20 是额度单位，不是张数；一张图扣 3-4，实际约 5-6 张/天"
     },
     "deepseek": {
       "unit": "free",
@@ -53,10 +71,15 @@
       "dailyGrant": null,
       "cumulative": false,
       "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
       "reset": "daily",
       "expiresAt": null,
       "avgPerTask": 0,
-      "note": "免费但有限流；2026-11 起限制长对话与每日额度；可用 DSH Go 插件扩展生图"
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["DeepSeek"],
+      "note": "免费但限流；2026-11 起限制长对话与每日额度；可用 DSH Go 插件扩展生图"
     },
     "yuanbao": {
       "unit": "free",
@@ -64,27 +87,86 @@
       "dailyGrant": null,
       "cumulative": false,
       "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
       "reset": null,
       "expiresAt": null,
       "avgPerTask": 0,
-      "note": "公开资料：代码与长文本免费不限量"
+      "costPerUnit": null,
+      "unlimited": true,
+      "models": ["Hunyuan Hy3", "DeepSeek"],
+      "note": "免费不限量；高峰深度思考会排队"
     },
     "qwen": {
-      "unit": "unknown",
+      "unit": "free",
       "balance": null,
       "dailyGrant": null,
       "cumulative": false,
       "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
       "reset": null,
       "expiresAt": null,
       "avgPerTask": 0,
-      "note": "基础生图免费，额度规则待确认"
+      "costPerUnit": null,
+      "unlimited": true,
+      "models": ["Qwen3.8-Max"],
+      "note": "基础功能免费不限次；视频每天 10 个之外受限；高峰限流"
+    },
+    "wenxin": {
+      "unit": "messages",
+      "balance": 50,
+      "dailyGrant": 50,
+      "cumulative": false,
+      "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
+      "reset": "00:00",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["文心 5.1"],
+      "note": "免费用户每日 50 次通用对话，0 点重置"
+    },
+    "hailuo": {
+      "unit": "videos",
+      "balance": 5,
+      "dailyGrant": 5,
+      "cumulative": false,
+      "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
+      "reset": "00:00",
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["MiniMax H3"],
+      "note": "每天 5 条视频"
+    },
+    "xunfei": {
+      "unit": "tokens",
+      "balance": 1000000000,
+      "dailyGrant": null,
+      "cumulative": true,
+      "cap": null,
+      "reserve": null,
+      "reserveExpiresAt": null,
+      "reset": null,
+      "expiresAt": null,
+      "avgPerTask": 0,
+      "costPerUnit": null,
+      "unlimited": false,
+      "models": ["Spark-X2.6"],
+      "note": "活动赠送 10 亿 token，需 API 接入 WorkBuddy"
     }
   },
   "rules": {
     "budgetMultiplier": 1.5,
     "fuseRatio": 0.8,
     "spendExpiringFirst": true,
-    "reserveUse": "critical-path-only"
+    "reserveUse": "critical-path-only",
+    "spreadLargeTasks": true
   }
 }

@@ -2,7 +2,7 @@
 
 > App 铸造厂 —— 用 DSH 当“包工头”、多个外部 AI 当工人的 App 开发流水线 Skill 集。
 
-> 状态：`v0.1.7-skeleton` — 结构完整，内容待填。
+> 状态：`v0.1.8-skeleton` — 结构完整，内容待填。
 > 仓库位置：本地仓库根目录（不写个人路径）；GitHub：https://github.com/WFY-1-BYO/app-foundry
 > 规格见 `SPEC.md`，需求见 `PRD.md`；本目录是**开发源**，不是安装位置。
 

@@ -99,6 +99,9 @@ app-foundry/
 | `providers.<id>.expiresAt` | string \| null | 整体到期日 |
 | `providers.<id>.reset` | string \| null | `00:00` / `monthly` / null |
 | `providers.<id>.avgPerTask` | number | 单任务均值 |
+| `providers.<id>.costPerUnit` | string \| null | 单次消耗，如 `3-4 credits/image` |
+| `providers.<id>.unlimited` | boolean | 是否不限量 |
+| `providers.<id>.models` | string[] | 可提供的模型 |
 | `rules.budgetMultiplier` | number | 预算门禁倍数，默认 1.5 |
 | `rules.fuseRatio` | number | 熔断比例，默认 0.8 |
 | `rules.spendExpiringFirst` | boolean | 先花当天清零的额度 |
