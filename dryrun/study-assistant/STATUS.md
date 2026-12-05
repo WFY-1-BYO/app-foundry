@@ -11,7 +11,7 @@
 | T-103 | 深链（内置+自定义） | 待定 | todo | T-101 |
 | T-104 | 前端整合与倒计时 | 待定 | todo | T-101/102/103/105 |
 | T-105 | Notein 分屏 / PDF | 待定 | todo | T-101 |
-| T-106 | 短答不判分 | 待定 | doing | — |
+| T-106 | 短答不判分 | 待定 | delivered（13/13，编译待 CI） | — |
 
 状态：`todo / doing / delivered / verified / integrated / regression / accepted / blocked`
 
@@ -29,7 +29,9 @@
 
 ## 当前阻塞
 
-- T-101：文件已齐、Dart 15/15 绿；`t-101` 分支已提交 `580243d`，但 GitHub 连接失败，远程未推送，Android 编译未验证。
+- T-101：文件齐、Dart 15/15；`t-101` 分支提交 `580243d`，GitHub 连接失败，远程未推送。
+- T-106：元宝 patch 已 apply、13/13；缺交接文件，且同一分支未推送。
+- Android 编译 / 真机验收未做。
 
 ## 下一步
 

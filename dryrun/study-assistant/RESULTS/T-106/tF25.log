@@ -1,0 +1,29 @@
+﻿
+[F25 验收① score = 客观题答对分 / 客观题总分]
+  PASS  10 客观（8 对）+ 2 简答 → 80/100 = 0.8，简答 24 分不进分母
+  PASS  short：graded=false、awardedPoints=0；objective：graded=true
+
+[F25 验收② 状态机：8 对 → 80% 判达标]
+  PASS  逐题提交后按 0.8 进 summary，简答只被记录
+  PASS  通过线仍取 plan.passLine（双层 75% 分离不被破坏）
+
+[F25 验收③ 简答乱写不影响判分]
+  PASS  内容 / correct / 满分如何乱标，score 恒为 0.8
+  PASS  纯客观题（无简答）同样按 8/10 = 0.8
+
+[F25 验收④ 全是简答 → recordedOnly，不判达标，进复盘]
+  PASS  recordedOnly=true / score 为 null / 不产生测验成绩
+  PASS  简答原文进复盘 / 笔记，可读回且不改 .studypack 实体
+
+[F25 验收⑤ 简答内容可在复盘 / 笔记回看]
+  PASS  可写入笔记块、序列化可回看，显隐不删数据
+
+[F25 验收⑥ 非法入参与错误阶段]
+  PASS  空列表 / 非法类型 / 非法分值 / 空题号一律 ValidationError
+  PASS  非 quiz 阶段提交逐题作答被拒绝，且失败不改变阶段
+
+[F25 验收⑦ 旧 API 未回归（F8 旧断言不删、不放宽）]
+  PASS  submitQuizScore 的达标 / 未达标 / 越界行为保持原样
+  PASS  归因回路后再测：多轮明细按轮保留，objectiveScore 取最后一轮
+
+TOTAL pass=13 fail=0 ALL_GREEN

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — 2026-12-05
+
+- 元宝 T-106 patch 已应用：`git apply` 一次通过，`tF25` 13/13；全量 532/534（2 个 node 环境失败）。
+- 新增 `RESULTS/SCORECARD.md`：元宝 7.6 / DeepSeek 7.0；元宝质量赢、DeepSeek 速度赢。
+- 任务包升级：新增 `PACKETS/00-工程约定.md`（零依赖、framework.dart、输出格式、回归底线），并放进每个 DELIVER 目录。
+- `templates/PACKET.md` 与 `task-card.md` 增加“工程约定”必填项。
+
 ## 0.2.11 — 2026-12-05
 
 - 从保存的 DeepSeek HTML 中提取 T-101 全部 9 个文件；应用到 `study-agent` 分支 `t-101`（提交 `580243d`）。
